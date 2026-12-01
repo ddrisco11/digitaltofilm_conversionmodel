@@ -1,5 +1,9 @@
 # Digital to Film
 
+<p>
+  <img src="assets/digital-to-film-card.png" alt="Digital to Film illustrated card" width="100%" />
+</p>
+
 I explore digital-to-film conversion through learned recipes and a simulation of photographic materials. The browser demos process photos on-device. My current headline model, **Scan-B**, develops a three-layer negative, exposes a separate paper emulsion, and computes the reflected print.
 
 **[Open Scan-B →](https://ddrisco11.github.io/digitaltofilm_conversionmodel/chemistry.html)** · [How I trained the converter](converter/README.md) · [Dataset and photo credits](DATASET.md)
